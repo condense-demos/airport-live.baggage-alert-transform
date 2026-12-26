@@ -1,0 +1,17 @@
+{
+  "name": "airport-live.baggage-alert-transform",
+  "version": "1.0.0",
+  "description": "Condense transform: alerts on bags not loaded close to departure.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
